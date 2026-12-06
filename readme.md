@@ -7,9 +7,6 @@ This system eliminates manual intervention by integrating monitoring, decision-m
 
 ---
 
-## 🌐 Live Demo
-👉 http://monitoring-alb-66298104.ap-south-2.elb.amazonaws.com
-
 ---
 
 ## ⚡ Key Highlights
@@ -193,7 +190,7 @@ This project demonstrates real-world cloud engineering skills including:
 
 
 ## 👨‍💻 Author
-Himanshu Yadav
+Ashok Jadhav
 
 
 
