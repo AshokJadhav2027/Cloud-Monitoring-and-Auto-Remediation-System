@@ -1,6 +1,6 @@
-# 🚀 Cloud Monitoring & Auto-Remediation System (AWS)
+# Monitoring & Auto-Remediation System (AWS)
  
-## 🔥 Overview
+##  Overview
 A production-grade, event-driven cloud monitoring system built on AWS that automatically detects, classifies, and remediates infrastructure issues in real-time.
 
 This system eliminates manual intervention by integrating monitoring, decision-making, and remediation into a fully automated workflow.
